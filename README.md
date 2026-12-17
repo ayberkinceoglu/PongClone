@@ -31,7 +31,7 @@ My first game made with Unity 6: a classic two-player Pong clone.
 
 ## What I learned
 
-Rigidbody2D types (Dynamic/Kinematic), the difference between `Update` and `FixedUpdate`, `Mathf.Clamp`, coroutines, triggers vs. collisions, and splitting responsibilities across scripts.
+Rigidbody2D types (Dynamic/Kinematic), `Mathf.Clamp`, coroutines, triggers vs. collisions, and splitting responsibilities across scripts.
 
 ## Notes
 
