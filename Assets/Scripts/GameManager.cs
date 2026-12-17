@@ -49,7 +49,7 @@ public class GameManager : MonoBehaviour
         UpdateScoreText();
         if(leftPaddleScore == winScore)
         {
-            GameOver("Sol Oyuncu Kazandı");
+            GameOver("The Winner is Player 1");
         }
         else
         {
@@ -65,7 +65,7 @@ public class GameManager : MonoBehaviour
         UpdateScoreText();
         if (rightPaddleScore == winScore)
         {
-            GameOver("Sağ Oyuncu Kazandı");
+            GameOver("The Winner is Player 2");
         }
         else
         {
